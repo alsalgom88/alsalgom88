@@ -4,7 +4,7 @@
 
 Badalona, Catalunya
 
-[LinkedIn](https://www.linkedin.com/in/alejandro-salido-gomez/) · [GitLab](https://gitlab.com/alsalgom88) · [Portfolio](https://gitlab.com/alsalgom88/alsalgom88.gitlab.io)
+[LinkedIn](https://www.linkedin.com/in/alejandro-salido-gomez/) · [GitLab](https://gitlab.com/alsalgom88) · [Portfolio web](https://alsalgom88.gitlab.io/) · [CV web](https://alsalgom88.gitlab.io/cv.html)
 
 ## Sobre mi
 
@@ -27,10 +27,19 @@ M’interessa l’aprenentatge basat en projectes, la documentació tècnica acc
 - Docència i tutoria de Sistemes Microinformàtics i Xarxes a l’Institut Badalona VII.
 - Experiència docent anterior a l’Institut Puig Castellar i a l’Institut La Pineda.
 - Formació en Desenvolupament d’Aplicacions Web i Administració de Sistemes Informàtics en Xarxa.
-- Estudis de tecnologies de la informació a la UOC i formació continuada en ciberseguretat.
+- Grau en Traducció, Interpretació i Llengües Aplicades (UOC / UVic-UCC), en curs; especialització en ciberseguretat (IOC) i micrograu a la UNED, en curs.
 - Formació complementària en competència digital docent, Python, IA i FP dual.
 
 ## Projectes i recursos
+
+| Projecte | Àmbit |
+|---|---|
+| [Android i Kotlin — 0489](https://github.com/alsalgom88?tab=repositories&q=0489) | Desenvolupament mòbil, MVVM, Compose i Navigation |
+| [Desenvolupament web client — 0612](https://github.com/alsalgom88/GS_DAW_0612) | HTML, CSS i JavaScript |
+| [Entorns de desenvolupament — 0487](https://github.com/alsalgom88/GS_DAM_DAW_0487) | Cicle de vida i eines de desenvolupament |
+| [Laboratori Lubuntu](https://github.com/alsalgom88/Entorns_Desenvolupament_Lubuntu_DAM_DAW_25_26) | Linux i virtualització educativa |
+| [Odoo amb Docker](https://github.com/alsalgom88/GS_DAM1_odoo16-docker-ubuntu24-vm) | ERP, PostgreSQL i desplegament de serveis |
+
 
 - Materials educatius per a SMX, DAW i DAM: pràctiques, exemples i documentació.
 - Entorns Linux educatius, virtualització i automatització d’instal·lacions.
